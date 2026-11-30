@@ -1,0 +1,454 @@
+BEGIN:VCALENDAR
+PRODID:-//Codex//UKD Elective Timetable//UK
+VERSION:2.0
+CALSCALE:GREGORIAN
+X-WR-CALNAME:УКД — вибіркові дисципліни
+X-WR-TIMEZONE:Europe/Kyiv
+BEGIN:VEVENT
+UID:0e580c6a-be6b-5064-a742-1d0381ed7206
+DTSTAMP:20261130T172934Z
+DTSTART:20261207T063000Z
+DTEND:20261207T075000Z
+SUMMARY:Бізнес-аналіз ІТ-проєктів (лекція)
+LOCATION:Google Meet
+URL:https://meet.google.com/shg-aprh-fvz
+DESCRIPTION:Пара 1 · дистанційно\nВикладач — Як
+ убовський Володимир Петрович\nЗбірна гр
+ упа 7Б0207лз\nGoogle Meet — https://meet.google.com/shg-aprh-fvz
+END:VEVENT
+BEGIN:VEVENT
+UID:86d77111-a1ff-50e1-ad36-b0d6d3ea5f6f
+DTSTAMP:20261130T172934Z
+DTSTART:20261207T113000Z
+DTEND:20261207T125000Z
+SUMMARY:Монетизація контенту (практична)
+LOCATION:Google Meet
+URL:https://meet.google.com/wio-dmxf-znx
+DESCRIPTION:Пара 4 · дистанційно\nВикладач — Ма
+ лий Тарас Сергійович\nЗбірна група 7Б0070з\
+ nGoogle Meet — https://meet.google.com/wio-dmxf-znx
+END:VEVENT
+BEGIN:VEVENT
+UID:57bd0ebb-2320-5181-85f6-fa1b70e1218b
+DTSTAMP:20261130T172934Z
+DTSTART:20261207T161000Z
+DTEND:20261207T173000Z
+SUMMARY:Програмна інженерія для мобільних п
+ латформ (лекція)
+LOCATION:Google Meet
+URL:https://meet.google.com/bwc-azxt-hfm
+DESCRIPTION:Пара 7 · дистанційно\nВикладач — За
+ городько Павло Володимирович\nЗбірна гр
+ упа 7Б0302лз\nGoogle Meet — https://meet.google.com/bwc-azxt-hfm
+END:VEVENT
+BEGIN:VEVENT
+UID:e938fb85-f155-51f2-bbe5-dd141f17f8f0
+DTSTAMP:20261130T172934Z
+DTSTART:20261207T174000Z
+DTEND:20261207T190000Z
+SUMMARY:Програмна інженерія для мобільних п
+ латформ (лекція)
+LOCATION:Google Meet
+URL:https://meet.google.com/bwc-azxt-hfm
+DESCRIPTION:Пара 8 · дистанційно\nВикладач — За
+ городько Павло Володимирович\nЗбірна гр
+ упа 7Б0302лз\nGoogle Meet — https://meet.google.com/bwc-azxt-hfm
+END:VEVENT
+BEGIN:VEVENT
+UID:0d6b3dce-bb1f-5118-940a-7d8fde162f23
+DTSTAMP:20261130T172934Z
+DTSTART:20261208T144000Z
+DTEND:20261208T160000Z
+SUMMARY:Комп’ютерні мережі (лекція)
+LOCATION:Google Meet
+URL:https://meet.google.com/aff-ihru-xyd
+DESCRIPTION:Пара 6 · дистанційно\nВикладач — Ба
+ жан Василь Дмитрович\nЗбірна група 7Б0046л
+ з\nGoogle Meet — https://meet.google.com/aff-ihru-xyd
+END:VEVENT
+BEGIN:VEVENT
+UID:4e104a55-d720-552b-beae-b71a05b39156
+DTSTAMP:20261130T172934Z
+DTSTART:20261208T161000Z
+DTEND:20261208T173000Z
+SUMMARY:Learn Ethical Hacking from Scratch (лекція)
+LOCATION:Google Meet
+URL:https://meet.google.com/bwc-azxt-hfm
+DESCRIPTION:Пара 7 · дистанційно\nВикладач — За
+ городько Павло Володимирович\nЗбірна гр
+ упа 7Б0177лз\nGoogle Meet — https://meet.google.com/bwc-azxt-hfm
+END:VEVENT
+BEGIN:VEVENT
+UID:edd1ad01-3dd8-54ac-872e-f097eb97550c
+DTSTAMP:20261130T172934Z
+DTSTART:20261208T174000Z
+DTEND:20261208T190000Z
+SUMMARY:Бізнес-аналіз ІТ-проєктів (практична
+ )
+LOCATION:Google Meet
+URL:https://meet.google.com/acn-ppvy-rzs
+DESCRIPTION:Пара 8 · дистанційно\nВикладач — Ма
+ ковишин Володимир Ігорович\nЗбірна груп
+ а 7Б0207з\nGoogle Meet — https://meet.google.com/acn-ppvy-rzs
+END:VEVENT
+BEGIN:VEVENT
+UID:86cbde64-1e26-5334-ab20-629800979d0d
+DTSTAMP:20261130T172934Z
+DTSTART:20261209T063000Z
+DTEND:20261209T075000Z
+SUMMARY:Монетизація контенту (практична)
+LOCATION:Google Meet
+URL:https://meet.google.com/wio-dmxf-znx
+DESCRIPTION:Пара 1 · дистанційно\nВикладач — Ма
+ лий Тарас Сергійович\nЗбірна група 7Б0070з\
+ nGoogle Meet — https://meet.google.com/wio-dmxf-znx
+END:VEVENT
+BEGIN:VEVENT
+UID:cea3aa41-5c9c-548f-910f-2e04d2a19cde
+DTSTAMP:20261130T172934Z
+DTSTART:20261209T161000Z
+DTEND:20261209T173000Z
+SUMMARY:Комп’ютерні мережі (практична)
+LOCATION:Google Meet
+URL:https://meet.google.com/aff-ihru-xyd
+DESCRIPTION:Пара 7 · дистанційно\nВикладач — Ба
+ жан Василь Дмитрович\nЗбірна група 7Б0046з\
+ nGoogle Meet — https://meet.google.com/aff-ihru-xyd
+END:VEVENT
+BEGIN:VEVENT
+UID:d6c281e1-6578-5563-8729-5f8bbf08713d
+DTSTAMP:20261130T172934Z
+DTSTART:20261209T174000Z
+DTEND:20261209T190000Z
+SUMMARY:Комп’ютерні мережі (практична)
+LOCATION:Google Meet
+URL:https://meet.google.com/aff-ihru-xyd
+DESCRIPTION:Пара 8 · дистанційно\nВикладач — Ба
+ жан Василь Дмитрович\nЗбірна група 7Б0046з\
+ nGoogle Meet — https://meet.google.com/aff-ihru-xyd
+END:VEVENT
+BEGIN:VEVENT
+UID:6e4999c8-b03d-5b57-885c-0dcd3552b0b0
+DTSTAMP:20261130T172934Z
+DTSTART:20261210T063000Z
+DTEND:20261210T075000Z
+SUMMARY:Програмна інженерія для мобільних п
+ латформ (практична)
+LOCATION:Google Meet
+URL:https://meet.google.com/bwc-azxt-hfm
+DESCRIPTION:Пара 1 · дистанційно\nВикладач — За
+ городько Павло Володимирович\nЗбірна гр
+ упа 7Б0302з\nGoogle Meet — https://meet.google.com/bwc-azxt-hfm
+END:VEVENT
+BEGIN:VEVENT
+UID:f0bb64cf-bf17-5583-a60f-3d5e24526426
+DTSTAMP:20261130T172934Z
+DTSTART:20261210T161000Z
+DTEND:20261210T173000Z
+SUMMARY:Бізнес-аналіз ІТ-проєктів (практична
+ )
+LOCATION:Google Meet
+URL:https://meet.google.com/acn-ppvy-rzs
+DESCRIPTION:Пара 7 · дистанційно\nВикладач — Ма
+ ковишин Володимир Ігорович\nЗбірна груп
+ а 7Б0207з\nGoogle Meet — https://meet.google.com/acn-ppvy-rzs
+END:VEVENT
+BEGIN:VEVENT
+UID:fc5e0825-f827-54a5-adde-9160b26a67e3
+DTSTAMP:20261130T172934Z
+DTSTART:20261210T174000Z
+DTEND:20261210T190000Z
+SUMMARY:Learn Ethical Hacking from Scratch (практична)
+LOCATION:Google Meet
+URL:https://meet.google.com/bwc-azxt-hfm
+DESCRIPTION:Пара 8 · дистанційно\nВикладач — За
+ городько Павло Володимирович\nЗбірна гр
+ упа 7Б0177з\nGoogle Meet — https://meet.google.com/bwc-azxt-hfm
+END:VEVENT
+BEGIN:VEVENT
+UID:3f535d4d-9d0b-5e41-bcf7-a5b2af3a83cc
+DTSTAMP:20261130T172934Z
+DTSTART:20261211T063000Z
+DTEND:20261211T075000Z
+SUMMARY:Монетизація контенту (практична)
+LOCATION:Google Meet
+URL:https://meet.google.com/wio-dmxf-znx
+DESCRIPTION:Пара 1 · дистанційно\nВикладач — Ма
+ лий Тарас Сергійович\nЗбірна група 7Б0070з\
+ nGoogle Meet — https://meet.google.com/wio-dmxf-znx
+END:VEVENT
+BEGIN:VEVENT
+UID:58018c75-3942-5f84-93af-6cf768f34cbb
+DTSTAMP:20261130T172934Z
+DTSTART:20261211T113000Z
+DTEND:20261211T125000Z
+SUMMARY:Комп’ютерні мережі (практична)
+LOCATION:Google Meet
+URL:https://meet.google.com/aff-ihru-xyd
+DESCRIPTION:Пара 4 · дистанційно\nВикладач — Ба
+ жан Василь Дмитрович\nЗбірна група 7Б0046з\
+ nGoogle Meet — https://meet.google.com/aff-ihru-xyd
+END:VEVENT
+BEGIN:VEVENT
+UID:0c3befd7-2b9e-5390-a21b-00914c0e8585
+DTSTAMP:20261130T172934Z
+DTSTART:20261211T161000Z
+DTEND:20261211T173000Z
+SUMMARY:Бізнес-аналіз ІТ-проєктів (практична
+ )
+LOCATION:Google Meet
+URL:https://meet.google.com/acn-ppvy-rzs
+DESCRIPTION:Пара 7 · дистанційно\nВикладач — Ма
+ ковишин Володимир Ігорович\nЗбірна груп
+ а 7Б0207з\nGoogle Meet — https://meet.google.com/acn-ppvy-rzs
+END:VEVENT
+BEGIN:VEVENT
+UID:497b1f83-7999-56a6-be50-7a3659ad832d
+DTSTAMP:20261130T172934Z
+DTSTART:20261211T174000Z
+DTEND:20261211T190000Z
+SUMMARY:Програмна інженерія для мобільних п
+ латформ (практична)
+LOCATION:Google Meet
+URL:https://meet.google.com/bwc-azxt-hfm
+DESCRIPTION:Пара 8 · дистанційно\nВикладач — За
+ городько Павло Володимирович\nЗбірна гр
+ упа 7Б0302з\nGoogle Meet — https://meet.google.com/bwc-azxt-hfm
+END:VEVENT
+BEGIN:VEVENT
+UID:d24e6096-0646-51e4-b416-7844dcefa411
+DTSTAMP:20261130T172934Z
+DTSTART:20261214T063000Z
+DTEND:20261214T075000Z
+SUMMARY:Бізнес-аналіз ІТ-проєктів (практична
+ )
+LOCATION:Google Meet
+URL:https://meet.google.com/acn-ppvy-rzs
+DESCRIPTION:Пара 1 · дистанційно\nВикладач — Ма
+ ковишин Володимир Ігорович\nЗбірна груп
+ а 7Б0207з\nGoogle Meet — https://meet.google.com/acn-ppvy-rzs
+END:VEVENT
+BEGIN:VEVENT
+UID:94d49ed2-dbb7-502d-9985-71ddbd1a5bf8
+DTSTAMP:20261130T172934Z
+DTSTART:20261214T113000Z
+DTEND:20261214T125000Z
+SUMMARY:Монетизація контенту (практична)
+LOCATION:Google Meet
+URL:https://meet.google.com/wio-dmxf-znx
+DESCRIPTION:Пара 4 · дистанційно\nВикладач — Ма
+ лий Тарас Сергійович\nЗбірна група 7Б0070з\
+ nGoogle Meet — https://meet.google.com/wio-dmxf-znx
+END:VEVENT
+BEGIN:VEVENT
+UID:20088180-8cf3-5acb-99b4-5325348d6145
+DTSTAMP:20261130T172934Z
+DTSTART:20261214T161000Z
+DTEND:20261214T173000Z
+SUMMARY:Програмна інженерія для мобільних п
+ латформ (практична)
+LOCATION:Google Meet
+URL:https://meet.google.com/bwc-azxt-hfm
+DESCRIPTION:Пара 7 · дистанційно\nВикладач — За
+ городько Павло Володимирович\nЗбірна гр
+ упа 7Б0302з\nGoogle Meet — https://meet.google.com/bwc-azxt-hfm
+END:VEVENT
+BEGIN:VEVENT
+UID:68c188eb-ab10-5cee-ba55-b11118804842
+DTSTAMP:20261130T172934Z
+DTSTART:20261214T174000Z
+DTEND:20261214T190000Z
+SUMMARY:Програмна інженерія для мобільних п
+ латформ (практична)
+LOCATION:Google Meet
+URL:https://meet.google.com/bwc-azxt-hfm
+DESCRIPTION:Пара 8 · дистанційно\nВикладач — За
+ городько Павло Володимирович\nЗбірна гр
+ упа 7Б0302з\nGoogle Meet — https://meet.google.com/bwc-azxt-hfm
+END:VEVENT
+BEGIN:VEVENT
+UID:4040c51c-71c0-59f4-a6f4-753b47454fb5
+DTSTAMP:20261130T172934Z
+DTSTART:20261215T144000Z
+DTEND:20261215T160000Z
+SUMMARY:Комп’ютерні мережі (практична)
+LOCATION:Google Meet
+URL:https://meet.google.com/aff-ihru-xyd
+DESCRIPTION:Пара 6 · дистанційно\nВикладач — Ба
+ жан Василь Дмитрович\nЗбірна група 7Б0046з\
+ nGoogle Meet — https://meet.google.com/aff-ihru-xyd
+END:VEVENT
+BEGIN:VEVENT
+UID:d1706037-987b-5e7c-9f2f-0c1b25611ddb
+DTSTAMP:20261130T172934Z
+DTSTART:20261215T161000Z
+DTEND:20261215T173000Z
+SUMMARY:Learn Ethical Hacking from Scratch (лекція)
+LOCATION:Google Meet
+URL:https://meet.google.com/bwc-azxt-hfm
+DESCRIPTION:Пара 7 · дистанційно\nВикладач — За
+ городько Павло Володимирович\nЗбірна гр
+ упа 7Б0177лз\nGoogle Meet — https://meet.google.com/bwc-azxt-hfm
+END:VEVENT
+BEGIN:VEVENT
+UID:667805bb-25bb-544d-b60f-6d0027c03c3f
+DTSTAMP:20261130T172934Z
+DTSTART:20261215T174000Z
+DTEND:20261215T190000Z
+SUMMARY:Бізнес-аналіз ІТ-проєктів (практична
+ )
+LOCATION:Google Meet
+URL:https://meet.google.com/acn-ppvy-rzs
+DESCRIPTION:Пара 8 · дистанційно\nВикладач — Ма
+ ковишин Володимир Ігорович\nЗбірна груп
+ а 7Б0207з\nGoogle Meet — https://meet.google.com/acn-ppvy-rzs
+END:VEVENT
+BEGIN:VEVENT
+UID:65d570f3-6dbb-568f-8da7-57d32708459b
+DTSTAMP:20261130T172934Z
+DTSTART:20261216T063000Z
+DTEND:20261216T075000Z
+SUMMARY:Монетизація контенту (практична)
+LOCATION:Google Meet
+URL:https://meet.google.com/wio-dmxf-znx
+DESCRIPTION:Пара 1 · дистанційно\nВикладач — Ма
+ лий Тарас Сергійович\nЗбірна група 7Б0070з\
+ nGoogle Meet — https://meet.google.com/wio-dmxf-znx
+END:VEVENT
+BEGIN:VEVENT
+UID:804c8f62-2093-5b6f-bf7a-17a7c347cbd6
+DTSTAMP:20261130T172934Z
+DTSTART:20261216T161000Z
+DTEND:20261216T173000Z
+SUMMARY:Комп’ютерні мережі (практична)
+LOCATION:Google Meet
+URL:https://meet.google.com/aff-ihru-xyd
+DESCRIPTION:Пара 7 · дистанційно\nВикладач — Ба
+ жан Василь Дмитрович\nЗбірна група 7Б0046з\
+ nGoogle Meet — https://meet.google.com/aff-ihru-xyd
+END:VEVENT
+BEGIN:VEVENT
+UID:7eadafc8-0f11-579c-9e75-9f218de37d57
+DTSTAMP:20261130T172934Z
+DTSTART:20261216T174000Z
+DTEND:20261216T190000Z
+SUMMARY:Комп’ютерні мережі (практична)
+LOCATION:Google Meet
+URL:https://meet.google.com/aff-ihru-xyd
+DESCRIPTION:Пара 8 · дистанційно\nВикладач — Ба
+ жан Василь Дмитрович\nЗбірна група 7Б0046з\
+ nGoogle Meet — https://meet.google.com/aff-ihru-xyd
+END:VEVENT
+BEGIN:VEVENT
+UID:1cb96354-8344-595b-a7ce-7c603bdc4d1e
+DTSTAMP:20261130T172934Z
+DTSTART:20261217T063000Z
+DTEND:20261217T075000Z
+SUMMARY:Програмна інженерія для мобільних п
+ латформ (практична)
+LOCATION:Google Meet
+URL:https://meet.google.com/bwc-azxt-hfm
+DESCRIPTION:Пара 1 · дистанційно\nВикладач — За
+ городько Павло Володимирович\nЗбірна гр
+ упа 7Б0302з\nGoogle Meet — https://meet.google.com/bwc-azxt-hfm
+END:VEVENT
+BEGIN:VEVENT
+UID:177b6f9a-9e90-5c87-9ed7-367f171ba535
+DTSTAMP:20261130T172934Z
+DTSTART:20261217T161000Z
+DTEND:20261217T173000Z
+SUMMARY:Бізнес-аналіз ІТ-проєктів (практична
+ )
+LOCATION:Google Meet
+URL:https://meet.google.com/acn-ppvy-rzs
+DESCRIPTION:Пара 7 · дистанційно\nВикладач — Ма
+ ковишин Володимир Ігорович\nЗбірна груп
+ а 7Б0207з\nGoogle Meet — https://meet.google.com/acn-ppvy-rzs
+END:VEVENT
+BEGIN:VEVENT
+UID:827acc46-f04b-5428-a56e-bacccf016d0c
+DTSTAMP:20261130T172934Z
+DTSTART:20261217T174000Z
+DTEND:20261217T190000Z
+SUMMARY:Learn Ethical Hacking from Scratch (практична)
+LOCATION:Google Meet
+URL:https://meet.google.com/bwc-azxt-hfm
+DESCRIPTION:Пара 8 · дистанційно\nВикладач — За
+ городько Павло Володимирович\nЗбірна гр
+ упа 7Б0177з\nGoogle Meet — https://meet.google.com/bwc-azxt-hfm
+END:VEVENT
+BEGIN:VEVENT
+UID:28c02e44-1a86-5dbb-b372-a76acc88f315
+DTSTAMP:20261130T172934Z
+DTSTART:20261218T063000Z
+DTEND:20261218T075000Z
+SUMMARY:Монетизація контенту (практична)
+LOCATION:Google Meet
+URL:https://meet.google.com/wio-dmxf-znx
+DESCRIPTION:Пара 1 · дистанційно\nВикладач — Ма
+ лий Тарас Сергійович\nЗбірна група 7Б0070з\
+ nGoogle Meet — https://meet.google.com/wio-dmxf-znx
+END:VEVENT
+BEGIN:VEVENT
+UID:82d4e308-afc7-519f-8b89-9d10e3412ccf
+DTSTAMP:20261130T172934Z
+DTSTART:20261218T080000Z
+DTEND:20261218T092000Z
+SUMMARY:Монетизація контенту (практична)
+LOCATION:Google Meet
+URL:https://meet.google.com/wio-dmxf-znx
+DESCRIPTION:Пара 2 · дистанційно\nВикладач — Ма
+ лий Тарас Сергійович\nЗбірна група 7Б0070з\
+ nGoogle Meet — https://meet.google.com/wio-dmxf-znx
+END:VEVENT
+BEGIN:VEVENT
+UID:d59d6a5f-59b6-5507-9c00-e41298fce140
+DTSTAMP:20261130T172934Z
+DTSTART:20261218T100000Z
+DTEND:20261218T112000Z
+SUMMARY:Монетизація контенту (практична)
+LOCATION:Google Meet
+URL:https://meet.google.com/wio-dmxf-znx
+DESCRIPTION:Пара 3 · дистанційно\nВикладач — Ма
+ лий Тарас Сергійович\nЗбірна група 7Б0070з\
+ nGoogle Meet — https://meet.google.com/wio-dmxf-znx
+END:VEVENT
+BEGIN:VEVENT
+UID:0fa8cc9d-9a51-588b-9db1-85f6f254a085
+DTSTAMP:20261130T172934Z
+DTSTART:20261218T113000Z
+DTEND:20261218T125000Z
+SUMMARY:Комп’ютерні мережі (практична)
+LOCATION:Google Meet
+URL:https://meet.google.com/aff-ihru-xyd
+DESCRIPTION:Пара 4 · дистанційно\nВикладач — Ба
+ жан Василь Дмитрович\nЗбірна група 7Б0046з\
+ nGoogle Meet — https://meet.google.com/aff-ihru-xyd
+END:VEVENT
+BEGIN:VEVENT
+UID:8b16f0b2-ce39-5b1f-b8f8-f5f6472c5f43
+DTSTAMP:20261130T172934Z
+DTSTART:20261218T161000Z
+DTEND:20261218T173000Z
+SUMMARY:Бізнес-аналіз ІТ-проєктів (практична
+ )
+LOCATION:Google Meet
+URL:https://meet.google.com/acn-ppvy-rzs
+DESCRIPTION:Пара 7 · дистанційно\nВикладач — Ма
+ ковишин Володимир Ігорович\nЗбірна груп
+ а 7Б0207з\nGoogle Meet — https://meet.google.com/acn-ppvy-rzs
+END:VEVENT
+BEGIN:VEVENT
+UID:e5ce7789-647d-5a72-8b99-0fc731029ca1
+DTSTAMP:20261130T172934Z
+DTSTART:20261218T174000Z
+DTEND:20261218T190000Z
+SUMMARY:Програмна інженерія для мобільних п
+ латформ (практична)
+LOCATION:Google Meet
+URL:https://meet.google.com/bwc-azxt-hfm
+DESCRIPTION:Пара 8 · дистанційно\nВикладач — За
+ городько Павло Володимирович\nЗбірна гр
+ упа 7Б0302з\nGoogle Meet — https://meet.google.com/bwc-azxt-hfm
+END:VEVENT
+END:VCALENDAR
